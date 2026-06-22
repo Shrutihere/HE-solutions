@@ -1,0 +1,40 @@
+{
+    "name": "frontend",
+    "version": "0.0.0",
+    "scripts": {
+      "start": "ng serve --host 0.0.0.0 --port 5000 --disable-host-check true",
+      "build": "ng build",
+      "watch": "ng build --watch --configuration development",
+      "sample_tests": "jest --testMatch '**/src/app/sample-test.spec.ts' --reporters=default --reporters=jest-junit",
+      "main_tests": "jest --testMatch '**/src/app/main-test.spec.ts' --reporters=default --reporters=jest-junit"
+    },
+    "private": true,
+    "dependencies": {
+      "@angular/animations": "16.2.0",
+      "@angular/common": "16.2.0",
+      "@angular/compiler": "16.2.0",
+      "@angular/core": "16.2.0",
+      "@angular/forms": "16.2.0",
+      "@angular/platform-browser": "16.2.0",
+      "@angular/platform-browser-dynamic": "16.2.0",
+      "@angular/router": "16.2.0",
+      "bootstrap": "5.3.0",
+      "rxjs": "7.8.0",
+      "tslib": "2.5.0"
+    },
+    "devDependencies": {
+      "@angular-devkit/build-angular": "16.2.10",
+      "@angular/cli": "16.2.10",
+      "@angular/compiler-cli": "16.2.0",
+      "@types/jest": "29.5.14",
+      "esbuild": "0.18.20",
+      "jest": "29.7.0",
+      "jest-junit": "16.0.0",
+      "jest-preset-angular": "13.1.6",
+      "jest-transform-stub": "2.0.0",
+      "ts-jest": "29.2.5",
+      "ts-node": "10.9.2",
+      "typescript": "5.0.4",
+      "zone.js": "0.13.0"
+    }
+  }

@@ -1,0 +1,18 @@
+<div class="container">
+    <h1>Product Detail</h1>
+    <form class="product-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" [(ngModel)]="product.name" name="productName">
+
+        <label for="description">Description:</label>
+        <textarea id="description" [(ngModel)]="product.description" name="productDescription"></textarea>
+
+        <label for="price">Price:</label>
+        <input type="number" id="price" [(ngModel)]="product.price" name="productPrice">
+
+        <div class="buttons">
+            <button class="save-button" type="button" (click)="saveProduct()">Save</button>
+            <button class="cancel-button" type="button" routerLink="/products">Cancel</button>
+        </div>
+    </form>
+</div>

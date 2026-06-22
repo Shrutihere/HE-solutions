@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="2" failures="0" errors="0" time="4.406">
+  <testsuite name="ProductDetailComponent" errors="0" failures="0" skipped="0" timestamp="2026-06-22T06:46:32" time="3.652" tests="2">
+    <testcase classname="ProductDetailComponent should save new product" name="ProductDetailComponent should save new product" time="0.091">
+    </testcase>
+    <testcase classname="ProductListComponent should call loadProducts on init" name="ProductListComponent should call loadProducts on init" time="0.07">
+    </testcase>
+  </testsuite>
+</testsuites>

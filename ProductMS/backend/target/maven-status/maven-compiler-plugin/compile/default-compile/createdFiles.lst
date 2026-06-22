@@ -1,0 +1,5 @@
+com/hackerearth/fullstack/backend/SQLDialect.class
+com/hackerearth/fullstack/backend/controller/ProductController.class
+com/hackerearth/fullstack/backend/model/Product.class
+com/hackerearth/fullstack/backend/BackendApplication.class
+com/hackerearth/fullstack/backend/repository/ProductRepository.class
